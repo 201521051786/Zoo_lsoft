@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40656322-87d4-4d94-8200-ee9d1a16afa4">
+  <name>Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.Рацион</content>
+  <content>Document.КормоваяКарта</content>
+  <parentSubsystem>Subsystem.СоставлениеРационов</parentSubsystem>
+</mdclass:Subsystem>

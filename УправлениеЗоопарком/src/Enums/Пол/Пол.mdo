@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a0ed634-1657-4c3a-8087-791605205a9d">
+  <producedTypes>
+    <refType typeId="e962c622-77b0-4672-b09a-fd41834b5c92" valueTypeId="0c1d519d-3f46-4448-963c-137b6c0e8469"/>
+    <listType typeId="8371a4ec-88f6-4b72-b719-18ccfd76556f" valueTypeId="6733cd3a-d54e-400d-93d6-ff4b4f533e69"/>
+    <managerType typeId="d1611e4f-35c6-4cdc-a907-61d906583c61" valueTypeId="9916e8dc-f34a-4da8-96cc-f37a4cfde7b7"/>
+  </producedTypes>
+  <name>Пол</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пол</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ab724f4a-d42a-4ffa-970c-b8bc934a9561">
+    <name>Любой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Любой</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9bf54c6c-f2de-4ef7-b441-d88f99a40ab3">
+    <name>Самка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Самка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fd8eb09a-50f2-4bdf-a4e5-30d27b6b21b9">
+    <name>Самец</name>
+    <synonym>
+      <key>ru</key>
+      <value>Самец</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

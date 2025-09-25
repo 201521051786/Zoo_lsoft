@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe800c45-9c0e-45dd-a211-75229768c976">
+  <producedTypes>
+    <refType typeId="df90458a-3c71-4c3a-ab7e-dc3a79725d19" valueTypeId="ffb4c4b4-1fbe-4878-bd2c-636527e99b65"/>
+    <listType typeId="49e7206a-530a-4095-ad26-e196b01ee3ec" valueTypeId="4ae9b6ca-9a8e-4075-8f25-2a47862152bc"/>
+    <managerType typeId="56e09fc0-a5cf-4f6c-8409-22032a4306af" valueTypeId="72fec80d-6cef-49f7-83b2-6d83210cd240"/>
+  </producedTypes>
+  <name>ВидыПоступления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды поступления</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5191e266-18d8-41f1-bdba-6a9900d48999">
+    <name>Передержка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передержка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7444cf07-9438-436c-908c-9339fa1ddc28">
+    <name>Обмен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9692222d-528c-4b2d-932a-7fcd96ebf9ff">
+    <name>Приплод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приплод</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="67d19070-fec4-4cb1-a7d2-496785159e80">
+    <name>Покупка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Покупка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="134fa8cb-a36b-417c-9cc8-6eadd754430a">
+    <name>Перевод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перевод</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d13300e5-a94b-4259-b02c-39e66e203b28">
+    <name>Остаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Остаток</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d682e42b-0b8f-4c2e-be0f-f35a1a3e0bb3">
+    <name>Дарение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дарение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e210c296-6cbc-4e1f-904d-d8e69d924ead">
+    <name>Хранение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хранение</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

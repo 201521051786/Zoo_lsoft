@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bca4329d-a6da-499a-ae33-fc8beafc7d88">
+  <producedTypes>
+    <refType typeId="fcccba83-ab0b-490f-81b8-34a395a3cb9e" valueTypeId="1d686ab9-821c-4769-ae07-51d6f619c293"/>
+    <listType typeId="8e0ca9c3-c69d-46c4-87c6-f283d4e163b4" valueTypeId="b200ca2f-2312-4740-9bd8-316707d73906"/>
+    <managerType typeId="dfe37f01-1c53-4c8d-92c9-8259626105d0" valueTypeId="75ffea8e-b1b5-48e6-a0a9-d2a298d0666d"/>
+  </producedTypes>
+  <name>Состояние</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20aae3ae-4684-4153-b838-3b826b344169">
+  <producedTypes>
+    <objectType typeId="9e71558c-3508-4907-a48b-9e9322e25741" valueTypeId="7c92a5aa-46e9-40ac-b8f7-76e028b833fb"/>
+    <refType typeId="baec0064-a242-4245-9301-8655ca0339b1" valueTypeId="65ecec8c-370a-4ba1-ba08-9f767d39b572"/>
+    <selectionType typeId="038c38f8-6936-4275-832b-5ea0fd44b781" valueTypeId="f10f8c90-403d-483e-b190-4a27eb6a1012"/>
+    <listType typeId="6df8c393-5cd0-4de3-8a6f-bcbfc7fddab1" valueTypeId="dccf238a-6dd1-452b-b62b-17417b2d1874"/>
+    <managerType typeId="878c137c-93c0-48ef-9630-148929406f10" valueTypeId="541e4544-1a04-4a6e-bbdc-341a1db825bf"/>
+  </producedTypes>
+  <name>ИзменениеСостоянияЖивотного</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение состояния животного</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ИзменениеСостоянияЖивотного.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ИзменениеСостоянияЖивотного.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ИзменениеСостоянияЖивотного.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.ИзменениеСостоянияЖивотного.Form.ФормаВыбора</defaultChoiceForm>
+  <registerRecordsDeletion>AutoDelete</registerRecordsDeletion>
+  <registerRecords>InformationRegister.СчетЖивотного</registerRecords>
+  <registerRecords>AccumulationRegister.УчетЖивотных</registerRecords>
+  <registerRecords>InformationRegister.КФОЖивотного</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="c542e115-7eff-47cd-a537-b9716a9443d5">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="829edd68-f924-4ba3-8fe6-cf1187ad7e92">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4aee01df-b8a3-4abc-aa6f-30ea426036dc">
+    <name>ДатаПеревода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата перевода</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e3f300ba-42d8-4dc3-a7c6-44f8a288b5cf">
+    <name>ВидОперации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид операции</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидПеревода</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="445f4bb6-e14e-45fa-99fe-9c26f8edd2d3">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="014afad0-32a6-42e3-a0d5-af191a69894a">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7cc04157-8cde-4723-8d95-d236a2425225">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="8ee27a31-2eea-4eee-ad23-68506c2695f2">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="d5ab70cf-fe83-44e2-b7f8-74e702948bec">
+    <producedTypes>
+      <objectType typeId="363d757b-312b-4ab0-bab8-d19042f9443e" valueTypeId="930833ae-7a63-4ca6-a460-3530b3b90bb3"/>
+      <rowType typeId="7bf88eff-5ee7-4093-b5b4-876653d76322" valueTypeId="1734455d-46c2-46c7-9b72-ee9732f156a7"/>
+    </producedTypes>
+    <name>Животные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животные</value>
+    </synonym>
+    <attributes uuid="d0542b7e-f7d5-427c-9cb1-43dd4f32ad19">
+      <name>Животное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Животное</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Животные</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <choiceForm>Catalog.Животные.Form.ФормаВыбора</choiceForm>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ea7a6008-4ea7-4458-ae00-4740177141b8">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="baa2193c-f3ea-4ae3-bb6c-1ee905c85dd4">
+      <name>Секция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Секция</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Подразделения</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5ba15668-21de-4c96-8e94-c0e90d5c1f6b">
+      <name>ТекущийСчет</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текущий счет</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Счет</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6f49b269-707c-48e7-b471-7bc7181d8448">
+      <name>НовыйСчет</name>
+      <synonym>
+        <key>ru</key>
+        <value>Новый счет</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Счет</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2278f840-9b96-4cc9-ac75-4a7075dda469">
+      <name>ТекущийКФО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текущий КФО</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.КФО</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8e1a5eb0-fb3e-4a8e-9588-729552b57740">
+      <name>НовыйКФО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Новый КФО</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.КФО</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2cab13d3-091d-40f2-a66b-acb34cb7077f">
+      <name>ТекущийВидЖивотного</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текущий вид животного</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВидЖивотного</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f67325ce-bcdc-4596-8ff0-fa62ad05aab4">
+      <name>НовыйВидЖивотного</name>
+      <synonym>
+        <key>ru</key>
+        <value>Новый вид животного</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВидЖивотного</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="b5cae621-9e25-4714-9e3a-56632090b8cb">
+    <name>Печать</name>
+  </templates>
+  <templates uuid="e3efab29-b53d-4cef-9d74-d1da6dd0f6d2">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

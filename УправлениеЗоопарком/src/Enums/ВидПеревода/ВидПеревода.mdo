@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85fc8221-1309-4a08-855c-6b5c36140a58">
+  <producedTypes>
+    <refType typeId="43f00478-d8c6-49bf-b217-a3ecfde3966e" valueTypeId="1b807608-cf71-4093-af61-5df06f20df11"/>
+    <listType typeId="7ff1681c-6158-451e-a821-cc343b77e007" valueTypeId="60180ed0-923b-4124-ad89-135421da7b76"/>
+    <managerType typeId="ab789833-86fc-4971-b138-8b3a0ff4ceed" valueTypeId="3baff20d-e85e-4b56-bf83-e71b5c5482ae"/>
+  </producedTypes>
+  <name>ВидПеревода</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид перевода</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="8b3f9af0-f51c-40ef-8c15-27344bf54078">
+    <name>ПереводОсновноеПоголовье</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перевод в основное поголовье</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="19331742-e8e5-4544-831e-a8f27337a28c">
+    <name>ИзменениеСчетаУчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изменение счета учета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9a749d9f-7d91-4a25-b49f-d6263ce687ad">
+    <name>ИзменениеКФО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изменение КФО</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ea48f612-df86-465c-8b60-e46e7dc07a79">
+    <name>ИзменениеВидаЖивотного</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изменение вида животного</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

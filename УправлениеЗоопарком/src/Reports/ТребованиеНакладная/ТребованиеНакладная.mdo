@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ebc1ea0b-5e2b-4758-80cf-067823080894">
+  <producedTypes>
+    <objectType typeId="03ef4efa-e22b-45f1-b26d-dc0b0824ee9e" valueTypeId="5909a1ea-c485-4ca7-998e-24d50741bf1d"/>
+    <managerType typeId="3af35eed-9dc7-4516-8ed7-25ec4faaebe1" valueTypeId="0e242c43-166a-47e5-9120-fede08ebaac9"/>
+  </producedTypes>
+  <name>ТребованиеНакладная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Требование-накладная</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ТребованиеНакладная.Form.ФормаОтчета</defaultForm>
+  <defaultSettingsForm>Report.ТребованиеНакладная.Form.ФормаНастроек</defaultSettingsForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="a0a148df-7b51-4b33-b8cc-d5699d225352">
+    <name>ЗатребовалДолжность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Затребовал должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="78b0cf33-038d-43d0-8ff0-e70395b52e48">
+    <name>ЗатребовалФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Затребовал ФИО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="a3f0c56b-63d8-40bf-91d0-6f4245a8fad0">
+    <name>РазрешилДолжность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешил должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="77e2b230-0d02-455f-acea-c90064367065">
+    <name>РазрешилФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешил ФИО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="fc7f5938-7ae8-48af-a82e-81d78237a6f1">
+    <name>ОтпустилДолжность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отпустил должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5a38c5a7-fdb9-44f0-a0d1-b80fdaab140a">
+    <name>ОтпустилФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отпустил ФИО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="f9bfe471-7b52-4a35-a514-bfa4c1ec018c">
+    <name>ПолучилДолжность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получил должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3efe98d6-7b5b-48e3-9e55-bab1fab148d3">
+    <name>ПолучилФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получил ФИО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b0dd5a9d-200f-43aa-b2a6-1606e68c86ba">
+    <name>ИсполнительДолжность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4ddf5505-35b2-4794-a1e9-06c32698fb31">
+    <name>ИсполнительФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель ФИО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="a5d8c010-723b-4608-b4dc-7f323d254df5">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d60e0692-5770-4afd-9d98-80bee055bbcc">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="b69d3416-5997-49f7-86fa-e54690957882">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

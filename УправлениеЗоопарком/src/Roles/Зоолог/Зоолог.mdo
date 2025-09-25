@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="43fd65a1-b028-4c68-891f-18b3394f5722">
+  <name>Зоолог</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зоолог</value>
+  </synonym>
+  <comment>Зоорацион</comment>
+</mdclass:Role>

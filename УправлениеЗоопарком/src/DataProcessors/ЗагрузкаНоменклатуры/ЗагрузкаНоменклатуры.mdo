@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c20f3e60-e053-43a0-9de4-e54989cc70cb">
+  <producedTypes>
+    <objectType typeId="5db46e8f-159e-42e9-915c-cad2a91fe444" valueTypeId="b814a1cc-909c-4095-a3d9-d4d4b72d500a"/>
+    <managerType typeId="02954d20-bd61-476e-a845-928590644dd1" valueTypeId="d5cd6f20-c628-428f-9f33-030379aafb8f"/>
+  </producedTypes>
+  <name>ЗагрузкаНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49d59d9c-d182-4641-b1a4-37d84a93a9fc">
+  <producedTypes>
+    <refType typeId="18d33793-0d04-4022-9159-9976a60f6df6" valueTypeId="29ab93a8-e02d-46ff-977e-18ab6f38c734"/>
+    <listType typeId="f878c9b7-495b-408d-b260-f13929e431a4" valueTypeId="09cef0e5-49df-4ce4-aad1-3a3c0eab6498"/>
+    <managerType typeId="14bd47c2-cfe4-4dcf-afde-b5d7d373e3d9" valueTypeId="bb37c4c1-d348-4e1e-b705-061c6e645d29"/>
+  </producedTypes>
+  <name>ВидСписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид списания</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="296bf3c9-da4b-4622-90c7-2ed61082e6e8">
+    <name>Утилизация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Утилизация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="71461954-8dab-4851-b067-95a160aba4cb">
+    <name>Комплектация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектация</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

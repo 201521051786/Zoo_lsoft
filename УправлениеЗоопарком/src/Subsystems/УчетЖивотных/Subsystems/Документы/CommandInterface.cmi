@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsVisibility>
+    <visibilityFragments>
+      <command>Document.ВыбытиеЖивотных.Command.Печать</command>
+      <visible/>
+    </visibilityFragments>
+  </commandsVisibility>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Document.ПоступлениеЖивотных.StandardCommand.OpenList</commands>
+      <commands>Document.ИзменениеСостоянияЖивотного.StandardCommand.OpenList</commands>
+      <commands>Document.ВыбытиеЖивотных.StandardCommand.OpenList</commands>
+      <commands>Document.КарантинПриход.StandardCommand.OpenList</commands>
+      <commands>Document.КарантинРасход.StandardCommand.OpenList</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

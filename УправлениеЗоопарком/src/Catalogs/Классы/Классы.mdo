@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f8d777c6-d197-442e-bd0b-01108f8e72d2">
+  <producedTypes>
+    <objectType typeId="450af5f0-a637-4045-96cf-8eab20d30fcf" valueTypeId="ba918226-05a8-4d5b-8f2e-b7b44b266a25"/>
+    <refType typeId="547f3289-205d-4c10-8068-a5fc2c6d04ef" valueTypeId="165a5573-239c-4607-bc45-67fed0ad4989"/>
+    <selectionType typeId="6fcd0035-eb94-4956-ad9c-7a96fc58bcd1" valueTypeId="2180a9f5-418d-4050-b878-4f69b5acb0c9"/>
+    <listType typeId="ebdbafca-51da-4c97-9bfc-42921e0f6f26" valueTypeId="2b7d217b-3fe9-478e-9bc4-1ca3e95fddf3"/>
+    <managerType typeId="a6a6e70e-7bcd-4bb1-b244-97fef9afdb01" valueTypeId="cc8f1a46-0fe8-4f27-8234-75130e53eb20"/>
+  </producedTypes>
+  <name>Классы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Классы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Классы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Классы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.Классы.Form.ФормаСписка</defaultListForm>
+  <forms uuid="237850be-ec05-4f19-a7b6-8d3d62957d72">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

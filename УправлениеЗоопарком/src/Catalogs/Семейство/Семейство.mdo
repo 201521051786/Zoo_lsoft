@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16a5b291-37be-4c60-acc5-5586623670ab">
+  <producedTypes>
+    <objectType typeId="5da12b8b-2fd2-41e0-af71-808e404bfbd5" valueTypeId="72e06397-70e5-4a89-a41c-3bea72fcafa9"/>
+    <refType typeId="075323ee-812c-48cb-94cb-75b0a074c367" valueTypeId="1d2ec74d-cf69-41e5-b956-965b138b0a1e"/>
+    <selectionType typeId="ab824f84-1e37-4928-b362-98d4dbf8faef" valueTypeId="4e0831ad-6091-4435-82c3-07a400b7effe"/>
+    <listType typeId="06950a47-16aa-4375-b81a-6dbb12e6b05d" valueTypeId="56b75484-c90c-44dc-988d-9d07ec36a270"/>
+    <managerType typeId="3fe9fa01-64c3-40fa-b02c-5458c21595ca" valueTypeId="9290e922-0d99-4af3-8b0d-89723be21ed2"/>
+  </producedTypes>
+  <name>Семейство</name>
+  <synonym>
+    <key>ru</key>
+    <value>Семейство</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Семейство.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Семейство.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Семейство.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Семейство.Form.ФормаСписка</defaultListForm>
+  <forms uuid="306b40d4-948c-4cda-a459-aae3f56052a4">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f1c36259-0103-4b78-ba03-eb8ab7580414">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

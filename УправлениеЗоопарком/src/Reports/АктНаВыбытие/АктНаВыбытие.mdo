@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8abedaa9-d661-4c28-8a31-3d8576d96e15">
+  <producedTypes>
+    <objectType typeId="a3f43cd4-fcb0-4743-bdbe-262d995bc585" valueTypeId="2ededd3e-a69d-403b-893b-6c686debf4ee"/>
+    <managerType typeId="e065c266-ccb3-4a8d-923b-f69d819392c9" valueTypeId="569f61ee-4c1f-4e32-ba45-92eef52659ca"/>
+  </producedTypes>
+  <name>АктНаВыбытие</name>
+  <synonym>
+    <key>ru</key>
+    <value>Акт на выбытие</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.АктНаВыбытие.Form.ФормаОтчета</defaultForm>
+  <defaultSettingsForm>Report.АктНаВыбытие.Form.ФормаНастроек</defaultSettingsForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="f6a638bb-74cd-4d39-8cb2-2b549d75ee09">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПоступлениеНаСклад</types>
+      <types>DocumentRef.ВыбытиеЖивотных</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="44553fe0-742f-4c3c-a624-07b59710c431">
+    <name>Зоолог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зоолог</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ad185bd1-0af6-4fab-9828-8b4db40ca331">
+    <name>Зооинженер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зооинженер</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="75c08dce-cfdc-4c41-837e-f146360251cd">
+    <name>Ветврач</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ветврач</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="085781b5-6dbf-4045-acd5-d783981bfc62">
+    <name>Кладовщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="d9b8db55-de6c-4596-8879-005abbf8dbb9">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fe8a7ddf-ed2e-43bc-a793-1ce20ba0837c">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="23449c7e-9f60-4bab-a02e-a1c37b685e92">
+    <name>Макет1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b1e686e5-4e6f-4b68-b27a-f86b02e11cf5">
+  <producedTypes>
+    <refType typeId="471b8ed7-e3c0-41aa-b685-e6ea700fe8d8" valueTypeId="ba68f055-38d1-40fe-91db-e27b9401f708"/>
+    <listType typeId="64d3b479-9385-4440-a8f2-1ee5a75bddbb" valueTypeId="c1233c06-ee82-453f-98b5-dd9c16ae1bb2"/>
+    <managerType typeId="4a7706e6-11f7-49fc-8a54-ea118a347a51" valueTypeId="9091b3c4-1c1a-49b8-b607-f32ed9375fa2"/>
+  </producedTypes>
+  <name>ВидыГрафиковКормления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды графиков кормления</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="12ad12e2-8a05-47d1-96dd-fa11c750dfdf">
+    <name>Ежедневно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ежедневно</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f418dc8b-3e04-4450-86b8-fe897973e30f">
+    <name>Еженедельно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Еженедельно</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6cb3b527-63a8-4b7c-99d2-53176826b2db">
+    <name>Ежемесячно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ежемесячно</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

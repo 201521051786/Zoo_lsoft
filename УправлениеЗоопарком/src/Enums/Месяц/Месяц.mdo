@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be7f9489-47a2-4690-a812-dd25a948a8ab">
+  <producedTypes>
+    <refType typeId="64e53b76-08aa-46bc-8133-fdd9343fd8bd" valueTypeId="082ceb31-883c-492b-adc7-f18405380ca8"/>
+    <listType typeId="00287585-37e5-4321-9f6e-6c04ca3344d3" valueTypeId="3a78eba8-11e6-4b36-b559-65b50ec6b59b"/>
+    <managerType typeId="1fd2a506-42a8-498f-91fd-c03618ea235e" valueTypeId="eb12b909-7c03-4725-8868-a57c582410fa"/>
+  </producedTypes>
+  <name>Месяц</name>
+  <synonym>
+    <key>ru</key>
+    <value>Месяц</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cc9096a9-83cf-4393-82a1-ddd6f8d4cddf">
+    <name>Январь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Январь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ffcc3f97-9f08-4b9a-ace6-4e6f55602e86">
+    <name>Февраль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Февраль</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f969060c-e6c7-47ed-a9d5-a90b83f31275">
+    <name>Март</name>
+    <synonym>
+      <key>ru</key>
+      <value>Март</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="256768d4-e1b7-42dd-9f17-64073bfb4111">
+    <name>Апрель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Апрель</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="989a7c52-d81d-4540-9326-43e00c4f6813">
+    <name>Май</name>
+    <synonym>
+      <key>ru</key>
+      <value>Май</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="93ee5a62-0523-4d8c-8004-d6af9f8bcb07">
+    <name>Июнь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Июнь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1d86f63a-00a8-4511-a12b-5f417343697e">
+    <name>Июль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Июль</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c27b6cde-7775-43fc-808f-1f2665f620a7">
+    <name>Август</name>
+    <synonym>
+      <key>ru</key>
+      <value>Август</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="da099ea9-69e6-4514-b810-6eb5b9a3f90e">
+    <name>Сентябрь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сентябрь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d49b8958-59c0-4e4f-9eb8-9165408b006a">
+    <name>Октябрь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Октябрь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="29066b0d-133c-46d8-ac69-d0be44447a78">
+    <name>Ноябрь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ноябрь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7f42aaff-a841-4a56-8881-56937f2bdf95">
+    <name>Декабрь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декабрь</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

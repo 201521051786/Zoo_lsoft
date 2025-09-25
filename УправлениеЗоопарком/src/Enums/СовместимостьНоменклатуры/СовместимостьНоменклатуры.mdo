@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bca19d13-89b0-4a3b-b85a-d29b17da3076">
+  <producedTypes>
+    <refType typeId="07073899-26e3-4ac9-a09e-58fbec8d2da6" valueTypeId="dd1b02f4-0e4b-4137-b063-d3bd70e4219d"/>
+    <listType typeId="d7ad5d45-fc1e-4da8-9ba5-4089be088949" valueTypeId="c59887c8-a506-4b9f-a8ff-36e2b628d793"/>
+    <managerType typeId="65c89b22-7b1c-47df-a180-989e220bfbe3" valueTypeId="e28a137c-2399-4175-b896-98a293aa6d51"/>
+  </producedTypes>
+  <name>СовместимостьНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Совместимость номенклатуры</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="3b86cb0c-9254-4a86-a0e1-fd214ce49221">
+    <name>Полная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="88d17406-3a4a-44a6-af3e-1291ef342177">
+    <name>Частичная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Частичная</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

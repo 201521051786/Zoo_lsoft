@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02685891-2497-4fee-b9c8-54fa49830410">
+  <producedTypes>
+    <managerType typeId="0bc45ee9-d3ea-409c-a389-31d876c0aa13" valueTypeId="cba629bb-d5c7-4017-a230-0e2644a2664a"/>
+    <valueManagerType typeId="8fbae6d7-1131-442a-b355-fdd8290ba478" valueTypeId="d99289b8-e3a6-45b6-9cc5-f5a710528c1e"/>
+    <valueKeyType typeId="a62832a8-a4c6-4f8d-a1ca-bed11ef6310c" valueTypeId="ff76d9cb-640c-495a-9213-820f7653212f"/>
+  </producedTypes>
+  <name>МаксимальныйРазмерПрисоединенныхФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальный размер присоединенных файлов</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

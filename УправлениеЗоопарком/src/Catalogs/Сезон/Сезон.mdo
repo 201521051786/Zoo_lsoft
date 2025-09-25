@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9295a96-24e8-450a-971d-0729f91878dd">
+  <producedTypes>
+    <objectType typeId="8ae5fc03-7134-4618-bc2f-474274dea936" valueTypeId="e20aec42-bd53-459f-83e7-bbf3e36ae121"/>
+    <refType typeId="7d8d12fc-ea8e-44b4-9b5d-befffbe1769c" valueTypeId="b466f784-b6d8-4530-965f-3a65f159ebe1"/>
+    <selectionType typeId="5524b085-fa21-4ea7-848f-318737ac1aa8" valueTypeId="ee9fceb6-1b8b-4b36-8724-978b36268fcf"/>
+    <listType typeId="bb66398a-871f-4f97-b9c3-00856e46659d" valueTypeId="0ce876b4-0264-4023-868e-4bccaf76a10d"/>
+    <managerType typeId="530b9545-8eb9-4f59-b79c-436af24673c1" valueTypeId="5c2e6352-ac5e-4ac9-824c-5e3f1210c87a"/>
+  </producedTypes>
+  <name>Сезон</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сезон</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Сезон.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Сезон.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Сезоны</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Сезоны</value>
+  </extendedListPresentation>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="ad57d961-c0dc-463b-8e80-7621d74b4192">
+      <name>Весна</name>
+      <description>Весна</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="a6450d52-c6b6-44d1-9499-65290453a972">
+      <name>Зима</name>
+      <description>Зима</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="8bb5e67f-51fc-40fa-a4a1-cf63d2aae42d">
+      <name>КруглыйГод</name>
+      <description>Круглый год</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="fade59cb-a51c-45c0-8a3b-4b1678bc3a87">
+      <name>Лето</name>
+      <description>Лето</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="b3c1b5af-03fc-46cb-8c68-cdb76c42f10c">
+      <name>Осень</name>
+      <description>Осень</description>
+      <code xsi:type="core:StringValue">
+        <value>000000005</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Сезон.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Сезон.Form.ФормаСписка1</defaultListForm>
+  <defaultChoiceForm>Catalog.Сезон.Form.ФормаВыбора1</defaultChoiceForm>
+  <attributes uuid="59ca5c46-6f06-4b11-818f-598a26a97b84">
+    <name>МесяцС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц С</value>
+    </synonym>
+    <type>
+      <types>EnumRef.Месяц</types>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>1</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>12</value>
+    </maxValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="993083cd-5fba-4717-9ad3-60d002938f68">
+    <name>МесяцДо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц до (включительно)</value>
+    </synonym>
+    <type>
+      <types>EnumRef.Месяц</types>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>1</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>12</value>
+    </maxValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="26b65479-8609-4169-bc02-66ed32dba698">
+    <name>МесяцН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц Н</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d49154da-93ae-4938-806b-a57f5a004da2">
+    <name>МесяцК</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц К</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="896159f8-4e85-4e6a-9e31-2635cc944601">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c2876801-d279-428e-861f-08be64eeb85f">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="386d6a0d-264c-4ab2-ae38-36d33e94189c">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b880dbcc-b6a8-4aff-9e40-478fc1073a31">
+    <name>ФормаСписка1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка создать</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="edd64222-96be-47fc-b6a8-5dbeb17618de">
+    <name>ФормаВыбора1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора создать</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

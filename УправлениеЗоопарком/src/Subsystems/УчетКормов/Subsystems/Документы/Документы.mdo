@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38c38727-59dd-4869-b9f4-6222852a80f9">
+  <name>Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЗаявкаНаКормокухню</content>
+  <content>Document.ЗаявкаНаСклад</content>
+  <content>Document.ТребованиеНакладнаяНаВнутреннееПеремещение</content>
+  <content>Document.РасходныйОрдер</content>
+  <content>Document.ВыдачаКормовЖивотным</content>
+  <content>Document.ПоступлениеНаСклад</content>
+  <content>Document.СписаниеПродуктов</content>
+  <parentSubsystem>Subsystem.УчетКормов</parentSubsystem>
+</mdclass:Subsystem>

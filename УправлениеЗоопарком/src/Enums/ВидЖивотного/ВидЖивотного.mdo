@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0c1d559-2f6f-4c6f-bd83-0a1b420c6dae">
+  <producedTypes>
+    <refType typeId="2c307e37-2617-4eaf-9e65-64d57f4defe9" valueTypeId="360fa45e-901c-4871-a9cc-76430daf48de"/>
+    <listType typeId="d94c85b4-3b3c-4761-9700-29c41f02aa95" valueTypeId="3a80b126-3531-4d3b-8c1a-0b56a12eebcf"/>
+    <managerType typeId="9a7087f0-4dc5-4faa-bb32-23a975d2f125" valueTypeId="ccdfc928-136c-425d-8108-f898f393e3ac"/>
+  </producedTypes>
+  <name>ВидЖивотного</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид животного</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="3a50cb88-eb39-4de9-b96d-9f70dc0b93dc">
+    <name>Демонстрационное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Демонстрационное</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fe171499-159a-4059-882c-165b5ce36884">
+    <name>Кормовое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кормовое</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38780804-6f34-4465-91f3-51c43e50d66b">
+  <producedTypes>
+    <refType typeId="dc1981fc-48d5-4aa4-851b-bcf34243daa1" valueTypeId="251206ca-8323-4aca-b3e8-9d3aa41a1764"/>
+    <listType typeId="b1d72179-d517-4a9e-aa49-1674039fdc1f" valueTypeId="7679f048-2bd0-4787-8f29-f73df5037af6"/>
+    <managerType typeId="a79d37a7-0f21-4a76-b2ea-ef393236795d" valueTypeId="9c9ca923-137d-467b-a179-59e13cfdc8ad"/>
+  </producedTypes>
+  <name>ТипыОперацийПоступления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы операций поступления</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cca62bca-5b56-4258-bed3-b1f7b4335a20">
+    <name>ПоступлениеНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поступление номенклатуры</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e1b6a9e2-1bbf-40b8-bf48-b6123337c7d2">
+    <name>ПоступлениеЖивогоКорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поступление живого корма</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9107f6af-b676-4957-b22b-f60bff5ddd9f">
+    <name>ПоступлениеКомплектация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поступление комплекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0810be1e-311b-476e-a63b-ac765e776c5c">
+    <name>БлаготворительностьНаселения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Благотворительность населения</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

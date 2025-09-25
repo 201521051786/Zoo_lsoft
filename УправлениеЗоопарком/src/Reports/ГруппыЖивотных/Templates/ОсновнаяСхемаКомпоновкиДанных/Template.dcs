@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительНаименование</dataPath>
+			<field>РодительНаименование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительСемейство</dataPath>
+			<field>РодительСемейство</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительОтряд</dataPath>
+			<field>РодительОтряд</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительКласс</dataPath>
+			<field>РодительКласс</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Животное</dataPath>
+			<field>Животное</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоКФО</dataPath>
+			<field>КоличествоКФО</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество КФО</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоСчет</dataPath>
+			<field>КоличествоСчет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество счет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоВид</dataPath>
+			<field>КоличествоВид</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество вид</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Наименование</dataPath>
+			<field>Наименование</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтряды.Включает ССЫЛКА Справочник.Животные
+			ТОГДА ГруппыЖивотныхОтряды.Включает
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Животное,
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтряды.Включает ССЫЛКА Справочник.Классы
+			ТОГДА ГруппыЖивотныхОтряды.Включает
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Класс,
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтряды.Включает ССЫЛКА Справочник.Отряд
+			ТОГДА ГруппыЖивотныхОтряды.Включает
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Отряд,
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтряды.Включает ССЫЛКА Справочник.Семейство
+			ТОГДА ГруппыЖивотныхОтряды.Включает
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Семейство
+ПОМЕСТИТЬ ВтУсловия
+ИЗ
+	Справочник.ГруппыЖивотных.Отряды КАК ГруппыЖивотныхОтряды
+		ЛЕВОЕ СОЕДИНЕНИЕ Перечисление.ВидЖивотного КАК ВидЖивотного
+		ПО ГруппыЖивотныхОтряды.Включает = ВидЖивотного.Ссылка
+ГДЕ
+	ГруппыЖивотныхОтряды.Ссылка = &amp;Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтбор.УсловиеОтбора ССЫЛКА Справочник.Счет
+			ТОГДА ГруппыЖивотныхОтбор.УсловиеОтбора
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Счет,
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтбор.УсловиеОтбора ССЫЛКА Справочник.КФО
+			ТОГДА ГруппыЖивотныхОтбор.УсловиеОтбора
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК КФО,
+	ВЫБОР
+		КОГДА ГруппыЖивотныхОтбор.УсловиеОтбора ССЫЛКА Перечисление.ВидЖивотного
+			ТОГДА ГруппыЖивотныхОтбор.УсловиеОтбора
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК Вид
+ПОМЕСТИТЬ ВтУсловия3
+ИЗ
+	Справочник.ГруппыЖивотных.Отбор КАК ГруппыЖивотныхОтбор
+		ЛЕВОЕ СОЕДИНЕНИЕ Перечисление.ВидЖивотного КАК ВидЖивотного
+		ПО ГруппыЖивотныхОтбор.УсловиеОтбора = ВидЖивотного.Ссылка
+ГДЕ
+	ГруппыЖивотныхОтбор.Ссылка = &amp;Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ГруппыЖивотныхИсключения.Животное КАК Животное
+ПОМЕСТИТЬ ВтУсловия2
+ИЗ
+	Справочник.ГруппыЖивотных.Исключения КАК ГруппыЖивотныхИсключения
+ГДЕ
+	ГруппыЖивотныхИсключения.Ссылка = &amp;Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Животные.Родитель.Наименование КАК РодительНаименование,
+	Животные.Родитель.Класс КАК РодительКласс,
+	Животные.Родитель.Семейство КАК РодительСемейство,
+	Животные.Родитель.Отряд КАК РодительОтряд,
+	КОЛИЧЕСТВО(Животные.Наименование) КАК Наименование
+ИЗ
+	РегистрСведений.КФОЖивотного.СрезПоследних(&amp;дата, ) КАК КФОЖивотногоСрезПоследних
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Животные КАК Животные
+			ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ВидыЖивотных.СрезПоследних(&amp;дата, ) КАК ВидыЖивотныхСрезПоследних
+			ПО (ВидыЖивотныхСрезПоследних.Животное = Животные.Ссылка)
+			ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СчетЖивотного.СрезПоследних(&amp;дата, ) КАК СчетЖивотногоСрезПоследних
+			ПО (СчетЖивотногоСрезПоследних.Животное = Животные.Ссылка)
+		ПО КФОЖивотногоСрезПоследних.Животное = Животные.Ссылка,
+	(ВЫБРАТЬ
+		КОЛИЧЕСТВО(ВтУсловия3.КФО) КАК КоличествоКФО
+	ИЗ
+		ВтУсловия3 КАК ВтУсловия3
+	ГДЕ
+		ВтУсловия3.КФО &lt;&gt; ИСТИНА) КАК КолКФО,
+	(ВЫБРАТЬ
+		КОЛИЧЕСТВО(ВтУсловия3.Счет) КАК КоличествоСчет
+	ИЗ
+		ВтУсловия3 КАК ВтУсловия3
+	ГДЕ
+		ВтУсловия3.Счет &lt;&gt; ИСТИНА) КАК КолСчет,
+	(ВЫБРАТЬ
+		КОЛИЧЕСТВО(ВтУсловия3.Вид) КАК КоличествоВид
+	ИЗ
+		ВтУсловия3 КАК ВтУсловия3
+	ГДЕ
+		ВтУсловия3.Вид &lt;&gt; ИСТИНА) КАК КолВид
+ГДЕ
+	(Животные.Родитель.Отряд В
+				(ВЫБРАТЬ
+					ВтУсловия.Отряд КАК Отряд
+				ИЗ
+					ВтУсловия КАК ВтУсловия)
+			ИЛИ Животные.Родитель.Ссылка В
+				(ВЫБРАТЬ
+					ВтУсловия.Животное КАК Животное
+				ИЗ
+					ВтУсловия КАК ВтУсловия)
+			ИЛИ Животные.Родитель.Семейство В
+				(ВЫБРАТЬ
+					ВтУсловия.Семейство КАК Семейство
+				ИЗ
+					ВтУсловия КАК ВтУсловия)
+			ИЛИ Животные.Родитель.Класс В
+				(ВЫБРАТЬ
+					ВтУсловия.Класс КАК Класс
+				ИЗ
+					ВтУсловия КАК ВтУсловия))
+	И НЕ Животные.Родитель.Ссылка В
+				(ВЫБРАТЬ
+					ВтУсловия2.Животное КАК Животное
+				ИЗ
+					ВтУсловия2 КАК ВтУсловия2)
+	И ВЫБОР
+			КОГДА КолКФО.КоличествоКФО &gt; 0
+				ТОГДА КФОЖивотногоСрезПоследних.КФО В
+						(ВЫБРАТЬ
+							ВтУсловия3.КФО КАК КФО
+						ИЗ
+							ВтУсловия3 КАК ВтУсловия3)
+			ИНАЧЕ ИСТИНА
+		КОНЕЦ
+	И ВЫБОР
+			КОГДА КолСчет.КоличествоСчет &gt; 0
+				ТОГДА СчетЖивотногоСрезПоследних.Счет В
+						(ВЫБРАТЬ
+							ВтУсловия3.Счет КАК Счет
+						ИЗ
+							ВтУсловия3 КАК ВтУсловия3)
+			ИНАЧЕ ИСТИНА
+		КОНЕЦ
+	И ВЫБОР
+			КОГДА КолВид.КоличествоВид &gt; 0
+				ТОГДА ВидыЖивотныхСрезПоследних.Вид В
+						(ВЫБРАТЬ
+							ВтУсловия3.Вид КАК Вид
+						ИЗ
+							ВтУсловия3 КАК ВтУсловия3)
+			ИНАЧЕ ИСТИНА
+		КОНЕЦ
+
+СГРУППИРОВАТЬ ПО
+	Животные.Родитель.Наименование,
+	Животные.Родитель.Класс,
+	Животные.Родитель.Семейство,
+	Животные.Родитель.Отряд</query>
+	</dataSet>
+	<parameter>
+		<name>Ссылка</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Ссылка</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ГруппыЖивотных</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Дата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период</expression>
+	</parameter>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РодительНаименование</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Животное</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РодительКласс</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Класс</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РодительОтряд</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отряд</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РодительСемейство</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Семейство</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Наименование</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество животных</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Ссылка</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>3cd4f766-c5b5-4cb6-a423-adbfcd0dea95</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

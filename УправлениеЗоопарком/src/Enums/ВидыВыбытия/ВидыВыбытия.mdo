@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2e3fd1df-7cf9-449b-8040-7e8ebca6d42a">
+  <producedTypes>
+    <refType typeId="b3c15fac-be2b-409f-b29a-6076519ee966" valueTypeId="485c0c2a-e9e3-4925-9c1d-62b92bba7058"/>
+    <listType typeId="1cd7e5ab-2393-4f82-b2c7-783efe2a4362" valueTypeId="a427bdfb-bfcd-4b42-9fd7-3d572d4b72bf"/>
+    <managerType typeId="848b844b-476e-4c81-9c44-4c9b97fb94ef" valueTypeId="7ce53d50-ad32-48a8-ab45-95dcb1d69975"/>
+  </producedTypes>
+  <name>ВидыВыбытия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды выбытия</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2b774a82-a802-4882-a64d-36ee857e8d44">
+    <name>Выбраковка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбраковка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b965d7d9-2387-43c9-840d-fcfccb5394c5">
+    <name>Падеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Падеж</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="123aed27-488e-476b-baed-d241b8e814ad">
+    <name>Обмен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9c7dda4b-13a9-4b9f-8d89-fd200b6a4a23">
+    <name>Продажа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продажа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="091da547-872a-437c-8699-b718df0483f3">
+    <name>СПередержки</name>
+    <synonym>
+      <key>ru</key>
+      <value>С передержки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7c47bc7a-49ab-4add-bc0a-ebb353e46257">
+    <name>Перевод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перевод</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="05724dfe-d1d7-43bb-a695-09cd2d0af9c8">
+    <name>ЖивойКорм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Живой корм</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

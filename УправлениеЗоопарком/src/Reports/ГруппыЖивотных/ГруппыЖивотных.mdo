@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b2d40dd9-3c7a-433e-8b17-de5faa47e495">
+  <producedTypes>
+    <objectType typeId="faf930eb-9118-43af-bc31-4664105e7823" valueTypeId="7f5bf917-c25a-49b8-b055-89e1797b55aa"/>
+    <managerType typeId="f018d6ca-4fcb-4b6c-868b-c7e33fc8e2d2" valueTypeId="e808757e-3034-460e-ab63-e30bcb830af0"/>
+  </producedTypes>
+  <name>ГруппыЖивотных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Группы животных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ГруппыЖивотных.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ГруппыЖивотных.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="7cb23dcc-f3ab-4669-b7bd-b0b1094def97">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="95a6bcf7-cee0-4a31-b13d-00e56b0a15d3">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

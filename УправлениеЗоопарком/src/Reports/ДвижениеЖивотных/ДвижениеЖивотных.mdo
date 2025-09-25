@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b600ae2d-1159-404f-a213-c9309966cdb2">
+  <producedTypes>
+    <objectType typeId="5af8fb84-353a-47d7-8f98-d25ea0aaa048" valueTypeId="5ca89d31-3861-401b-9cda-449ee49d44b6"/>
+    <managerType typeId="81bc16ee-595c-429b-8b6a-399391d167fc" valueTypeId="b2306462-be2a-4af4-a629-a9f6da350114"/>
+  </producedTypes>
+  <name>ДвижениеЖивотных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение животных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ДвижениеЖивотных.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ДвижениеЖивотных.Template.Макет</mainDataCompositionSchema>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="d68a51d6-cb59-4074-85e9-a0d397641189">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="65cf19e6-dbf0-4421-8df4-28001389477d">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="5368b4b3-7ea8-49e4-b0b9-9f2a6f38f8fa">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

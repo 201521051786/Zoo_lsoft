@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ae4adec-e753-402a-960e-90959f71593b">
+  <producedTypes>
+    <selectionType typeId="ecb949c4-65a7-4cf5-91f0-5707f0f01a76" valueTypeId="0723d595-d28b-4848-ac39-be1712bf3a39"/>
+    <listType typeId="347f50cc-d354-462d-a196-a0cfcf8490db" valueTypeId="133696e5-cc84-40d9-ba6d-d197b538dc0a"/>
+    <managerType typeId="ccd0506a-cecc-4385-89e5-ad56562a4171" valueTypeId="963d459a-a3e9-421a-b56c-de04bb8588d4"/>
+    <recordSetType typeId="4454c7a2-689a-4c75-bc56-f0db4d3a30a4" valueTypeId="cb664fa4-6b1e-4671-a80d-8c9308b6afbc"/>
+    <recordKeyType typeId="aa5d1d2e-7c49-4acc-b78c-b702136344dd" valueTypeId="a045d4b3-9055-4c9f-b89c-6c4fb42ecd54"/>
+    <recordType typeId="a77b51ec-9dac-43ed-a5c0-5af6e2511be9" valueTypeId="5c48f6e9-a41e-4a89-a609-6f460b7b9cc9"/>
+    <recordManagerType typeId="d3077782-b633-4d5a-8e37-f03156dbf821" valueTypeId="2799e418-b942-4358-85ed-8cedaa42775e"/>
+  </producedTypes>
+  <name>ВидыЖивотных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды животных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Вид животного</value>
+  </recordPresentation>
+  <resources uuid="c4a2c5d2-e70c-4bb5-b429-8d8926c08d8c">
+    <name>Вид</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидЖивотного</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="2559f401-03b8-48d1-8bd8-4e7e9177e1a8">
+    <name>РегистраторСсылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистратор ссылка</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИзменениеСостоянияЖивотного</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="095b68d8-1414-4208-a494-ec1a8b18b912">
+    <name>Животное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животное</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Животные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

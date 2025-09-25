@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="167197ce-0105-4f6f-8170-92762807c619">
+  <producedTypes>
+    <objectType typeId="6362918a-c707-4e41-ae42-bbb3b524dab2" valueTypeId="88c13dde-8c45-4155-8e26-9b368626c7be"/>
+    <managerType typeId="f6708e38-53d2-4de4-8f1e-d5bb8dccefeb" valueTypeId="c38d9d86-7603-4495-94c7-0ef7e4aa6080"/>
+  </producedTypes>
+  <name>ИспользованиеКормовПоСекциям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование кормов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ИспользованиеКормовПоСекциям.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ИспользованиеКормовПоСекциям.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="6e36ec90-90d1-49ee-9382-520a6a3ab96a">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="566b479b-34d1-457e-8f7b-5de48b5b3923">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

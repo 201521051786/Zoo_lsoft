@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8aa4e727-0790-4413-9cd3-a76d5d2ef4b1">
+  <producedTypes>
+    <managerType typeId="1c689c1b-a9ee-45ac-b903-929ab9041c10" valueTypeId="ce1f2243-c7be-4aba-90c5-65936460ef74"/>
+    <valueManagerType typeId="f915b28d-e683-4495-b663-40e8082d0524" valueTypeId="8d87882b-320b-4ebb-8aee-91e99604d6dc"/>
+    <valueKeyType typeId="0c0083c3-1278-4a64-b833-369148fc847a" valueTypeId="223ae025-27e0-46c1-9965-ec12bbc52a92"/>
+  </producedTypes>
+  <name>РазрешитьПроведениеВМинус</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешить проведение в минус</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

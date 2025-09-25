@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94f4e12f-2b78-4f80-ad1f-1fceeb6b4d10">
+  <producedTypes>
+    <objectType typeId="59549eff-39a5-4038-8f12-a48fb19e20d2" valueTypeId="0c285e22-0127-4d70-b392-5eaced618f8a"/>
+    <refType typeId="eb523afa-4ac7-470c-907c-40ea725d18c8" valueTypeId="2cd97bc9-b8b6-496b-88db-c46008c2d0e8"/>
+    <selectionType typeId="8107b72f-9916-4ea8-81d3-7316a7454461" valueTypeId="a4714463-0771-4788-b242-7b69850d7106"/>
+    <listType typeId="4aa30866-de23-4470-886f-bdcdfb692442" valueTypeId="56ccfc43-0086-4ada-97d8-f2e197c4a5bb"/>
+    <managerType typeId="582f54c9-5b34-4257-9975-f04265cc784e" valueTypeId="8e9befe1-10ce-4647-a403-feb67e66ea80"/>
+  </producedTypes>
+  <name>ГруппыЖивотных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Группы животных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ГруппыЖивотных.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ГруппыЖивотных.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ГруппыЖивотных.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ГруппыЖивотных.Form.ФормаСписка</defaultListForm>
+  <tabularSections uuid="204c6caf-05c7-487f-8f4d-21fb8e41106b">
+    <producedTypes>
+      <objectType typeId="e575970c-2381-4ca2-a437-a29c0658c088" valueTypeId="07a317d1-0fc7-46a7-9074-0dadde18d851"/>
+      <rowType typeId="337ff76f-679d-4ca0-acf3-3cfa24dc991a" valueTypeId="b6dfbfe7-2208-482e-b1e6-7e8ecf9bf0f5"/>
+    </producedTypes>
+    <name>Отбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор</value>
+    </synonym>
+    <attributes uuid="228cf128-46d7-4bed-b944-8d385ed25550">
+      <name>УсловиеОтбора</name>
+      <synonym>
+        <key>ru</key>
+        <value>Условие отбора</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВидЖивотного</types>
+        <types>CatalogRef.КФО</types>
+        <types>CatalogRef.Счет</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="0ffc6df1-ddc1-4c30-bc1d-90f5e0526cf0">
+    <producedTypes>
+      <objectType typeId="5c4c2a62-d2d6-4a98-b95e-f364bdd4f7be" valueTypeId="0ef909b0-520f-4262-ad9b-02e63cc16883"/>
+      <rowType typeId="240f326c-89e8-447e-93b1-5513dcfb718f" valueTypeId="cc40c882-eee6-4cd8-b835-7fad9e73765b"/>
+    </producedTypes>
+    <name>Отряды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отряды</value>
+    </synonym>
+    <attributes uuid="458a791b-afbf-4094-8399-23a0cf478dd6">
+      <name>Включает</name>
+      <synonym>
+        <key>ru</key>
+        <value>Включает</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Семейство</types>
+        <types>CatalogRef.Классы</types>
+        <types>CatalogRef.Животные</types>
+        <types>CatalogRef.Отряд</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="58569c4a-339d-4512-9c3b-c3d0467fb2c9">
+    <producedTypes>
+      <objectType typeId="28a6548d-7cd2-4a47-9078-2da670ff6cd5" valueTypeId="206c810d-d463-4a39-95f8-6e8641a56c42"/>
+      <rowType typeId="0ca5cc8e-a369-4149-8bf6-04af7565bba5" valueTypeId="44713b13-04eb-4202-b384-8906a962c0ae"/>
+    </producedTypes>
+    <name>Исключения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исключения</value>
+    </synonym>
+    <attributes uuid="cf34f5f6-bea0-47fe-93a9-dc83b63a1b1d">
+      <name>Животное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Животное</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Животные</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceFoldersAndItems>Folders</choiceFoldersAndItems>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="dcee497f-5455-4bd2-873e-27ead0028a09">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="67bf068b-26cd-43be-b472-f13d6081ccb5">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

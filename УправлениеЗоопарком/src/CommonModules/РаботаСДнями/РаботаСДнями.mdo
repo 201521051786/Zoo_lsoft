@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8e72174-777b-488a-ba87-8209c141c171">
+  <name>РаботаСДнями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с днями</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>

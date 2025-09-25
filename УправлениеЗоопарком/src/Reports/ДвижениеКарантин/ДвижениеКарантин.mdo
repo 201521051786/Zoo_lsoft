@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="66f4f5ca-48bf-4b50-8d93-febf3a22b495">
+  <producedTypes>
+    <objectType typeId="5ee57048-acfd-4f9a-a76c-4b18ac780d7b" valueTypeId="aaa40815-1bf0-4a50-be44-bf31b5cdbe15"/>
+    <managerType typeId="4b33f5e7-addb-4e70-bb08-db45c6f465ca" valueTypeId="e9bb27ff-6b6e-409e-9d3b-effbce4237a5"/>
+  </producedTypes>
+  <name>ДвижениеКарантин</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение животных на карантине</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ДвижениеКарантин.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ДвижениеКарантин.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="d9382a96-2447-4338-a603-5e8cd5b2c9d2">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="a54954fb-3e11-46a3-9d72-2a3b254b14c4">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

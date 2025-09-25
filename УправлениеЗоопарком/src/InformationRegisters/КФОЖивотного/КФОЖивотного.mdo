@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee96360b-8459-4faa-b235-f49e23a86f02">
+  <producedTypes>
+    <selectionType typeId="c6ebc38e-d8b7-42bd-9b17-a47fc0ce2743" valueTypeId="4232fc2c-5684-42a0-a95f-f5a1388db789"/>
+    <listType typeId="c7db4c50-ac58-43da-9d39-8e12f5f08ce8" valueTypeId="382e36d7-c43b-4e76-ba73-b97336f06b73"/>
+    <managerType typeId="f81babc5-9e93-4486-a278-4c313efb60a1" valueTypeId="0a55a3ee-0d39-4a90-bc5f-646046705bd3"/>
+    <recordSetType typeId="9bc239ed-9311-4463-8c46-dc187184e17a" valueTypeId="54ad0a1e-5beb-4d72-9231-bacac1eeb630"/>
+    <recordKeyType typeId="c2bac65d-1c87-4464-aac5-a6bc158d4e07" valueTypeId="be655ea6-551b-4811-bcd9-125330fb6d70"/>
+    <recordType typeId="c8f37ef5-ae44-4566-843d-1bba341c5802" valueTypeId="5826de72-a60d-4799-96dc-2dd0b89de16d"/>
+    <recordManagerType typeId="cb294f1a-592c-4299-94c3-9f42edab57b1" valueTypeId="777f0d2c-e6bf-4afe-af63-d331266ecae4"/>
+  </producedTypes>
+  <name>КФОЖивотного</name>
+  <synonym>
+    <key>ru</key>
+    <value>КФО Животного</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="81ee1e41-ff4b-495f-b5be-a49e02f51783">
+    <name>КФО</name>
+    <synonym>
+      <key>ru</key>
+      <value>КФО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КФО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="669b3c45-78e7-4714-b37e-51e560019ad4">
+    <name>Животное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животное</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Животные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

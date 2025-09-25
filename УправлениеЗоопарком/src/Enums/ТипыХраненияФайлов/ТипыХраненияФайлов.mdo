@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef0ae2d0-2424-49e2-982c-25410bbfa1b0">
+  <producedTypes>
+    <refType typeId="45603fb5-179f-4697-91d4-bc22dc735953" valueTypeId="33a15616-b819-46ba-8015-1d8891d4e59d"/>
+    <listType typeId="0d11cbc3-5036-4fa2-9a0d-9a01e8e713b6" valueTypeId="c5dfdf6e-b7bb-4dde-a0b3-027c1c311900"/>
+    <managerType typeId="527379c9-9d96-46cf-b25a-6cdc20963194" valueTypeId="d62f378c-5800-400e-a1f6-31629a10ac4d"/>
+  </producedTypes>
+  <name>ТипыХраненияФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы хранения файлов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5769e1a0-7b15-4784-8721-accbce03cbcf">
+    <name>ВИнформационнойБазе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В информационной базе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1a44d6b0-27cc-464c-bc73-ad3dd510f188">
+    <name>ВТомахНаДиске</name>
+    <synonym>
+      <key>ru</key>
+      <value>В томах на диске</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d16dfe7-c89a-461e-9870-70e9c5ed828b">
+  <producedTypes>
+    <selectionType typeId="d08768dc-9b31-423f-b637-5813ec5ff63b" valueTypeId="c4866f78-753b-4aef-9de1-1d0c41c936fe"/>
+    <listType typeId="9ca95ece-805c-468a-a8ec-6c267aa6838b" valueTypeId="5b969ad2-b163-4561-9651-4dae16da14d4"/>
+    <managerType typeId="7dc8ddca-6ce8-420a-acb5-e3a519abc420" valueTypeId="d1b4cac8-39a8-4ba4-9288-eac693515dbf"/>
+    <recordSetType typeId="49aba2da-c8cb-4b91-a1ca-fb5967c85815" valueTypeId="e7d9880c-95e7-41fe-98e3-a06f2f2dc02d"/>
+    <recordKeyType typeId="312be87e-572d-464e-a52b-7cdd50eb9fdd" valueTypeId="7f9818c1-4cb8-4862-8b01-0f5a2ef21953"/>
+    <recordType typeId="09e59a52-7b7a-43d4-a715-ea40c330279a" valueTypeId="a5eadd72-11d5-4124-86bf-0aa8b38c421e"/>
+    <recordManagerType typeId="3fa49e01-b3ae-4efe-8490-cf1e4bdea765" valueTypeId="03f11d85-30ea-4db5-aa87-e82f6200a5e4"/>
+  </producedTypes>
+  <name>СчетЖивотного</name>
+  <synonym>
+    <key>ru</key>
+    <value>Счет животного</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="fd4f0526-a024-47b8-b93b-fd32262ba170">
+    <name>Счет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Счет</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c567d9bb-1df6-4e28-9a89-dede9b1c8928">
+    <name>Животное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животное</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Животные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

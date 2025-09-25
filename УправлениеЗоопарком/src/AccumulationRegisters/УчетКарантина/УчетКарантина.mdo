@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f4c8a75-295d-4501-a233-db05885d89a2">
+  <producedTypes>
+    <selectionType typeId="78cb6ef2-a226-4b53-8a2f-9d68cff92e51" valueTypeId="6f34b3c6-4937-48e0-992e-36a115c7d88a"/>
+    <listType typeId="9417d057-f551-4050-983a-572165ac39ba" valueTypeId="fdf9aa33-cc2f-4edd-89f0-dc7eb27af40c"/>
+    <managerType typeId="9e8ccf5c-5ecf-4348-a546-dceea12896d6" valueTypeId="5c9dff15-fa37-43be-9283-19ddc8f5f2d3"/>
+    <recordSetType typeId="8b8db589-9290-49e5-8c0c-418bc03579b9" valueTypeId="a66666c2-849a-4788-a78c-47451772cd2b"/>
+    <recordKeyType typeId="bd5ddf6c-65be-4b25-a24f-6037abd5f2e4" valueTypeId="1c1b979a-d63f-4578-846b-8cb588ed0564"/>
+    <recordType typeId="28648276-4e59-4fa3-abf3-145fa40769a2" valueTypeId="57526eb1-e1d2-44b7-bf9e-07c575184707"/>
+  </producedTypes>
+  <name>УчетКарантина</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет карантина</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="df5343cd-c456-4e35-8ab3-7b8e51a110c2">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="aace4f5c-82d0-4ab0-a160-40ceb6ae3ebd">
+    <name>Животное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животное</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Животные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceFoldersAndItems>Folders</choiceFoldersAndItems>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="c22ec6e6-fd58-457b-9ca1-cef6929d7014">
+    <name>Счет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Счет</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

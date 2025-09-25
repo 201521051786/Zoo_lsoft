@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b33cc622-1bbd-4d1f-afb5-0d1783f88d23">
+  <producedTypes>
+    <objectType typeId="d0d89332-41bb-4da0-961b-3c422879ad11" valueTypeId="4d62d003-2b09-4609-9fbd-670a5e99221b"/>
+    <managerType typeId="068fead9-4d3c-4af4-9df9-bb725199c0f9" valueTypeId="241bd07f-862f-4061-b96e-ad150e44e17f"/>
+  </producedTypes>
+  <name>НаличиеКормовНаСкладе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запасы на складах</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.НаличиеКормовНаСкладе.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.НаличиеКормовНаСкладе.Template.Макет</mainDataCompositionSchema>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="7bd972cd-0d59-4ee3-baf0-8b7bfe357232">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="25b1eb75-c22e-4212-b00d-2f63ef7956ab">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="ba430363-eba2-40ce-ab45-2966a6ace6e2">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

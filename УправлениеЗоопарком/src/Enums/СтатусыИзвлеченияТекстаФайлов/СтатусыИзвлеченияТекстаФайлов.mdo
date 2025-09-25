@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8d9f6a2-7521-4f74-a64e-e999dca1ec51">
+  <producedTypes>
+    <refType typeId="7dc360c7-8492-44ff-aa86-8e57c5e5ec82" valueTypeId="ae53afa2-c66f-4344-b221-f347e45653a2"/>
+    <listType typeId="04ca469e-5736-48c4-aa9a-20cf0f61ca00" valueTypeId="a9c2ec79-00af-4a2a-8d72-8bba633aa91d"/>
+    <managerType typeId="287a223a-bdec-42c9-9940-59b3dc97c0bf" valueTypeId="6b24e984-6885-46d2-a18d-c92b0a8faa2c"/>
+  </producedTypes>
+  <name>СтатусыИзвлеченияТекстаФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы извлечения текста файлов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="15ed2ba5-1e79-48c4-b049-5cc6b32160a1">
+    <name>НеИзвлечен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не извлечен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4076f9e2-67f6-4443-8a11-eacfb5b4beb6">
+    <name>Извлечен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Извлечен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="80af8e0f-d4ca-4f0a-80cc-0bb13486c14c">
+    <name>ИзвлечьНеУдалось</name>
+    <synonym>
+      <key>ru</key>
+      <value>Извлечь не удалось</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

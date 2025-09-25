@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="84f27200-8410-4ee9-992f-14a90930db36">
+  <producedTypes>
+    <objectType typeId="5538a29c-86f6-4524-9fa3-66c4d3034a81" valueTypeId="bda15460-346e-4d95-b2e6-3200a399b187"/>
+    <managerType typeId="701630b5-71fb-4b62-8e14-bc8c68439db8" valueTypeId="4d57c682-d2c0-450e-a1c9-6e1555090e49"/>
+  </producedTypes>
+  <name>НеИспользуетсяОтчетПоСкладу</name>
+  <synonym>
+    <key>ru</key>
+    <value>Не используется отчет по складу</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.НеИспользуетсяОтчетПоСкладу.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.НеИспользуетсяОтчетПоСкладу.Template.Макет</mainDataCompositionSchema>
+  <defaultSettingsForm>Report.НеИспользуетсяОтчетПоСкладу.Form.ФормаНастроек</defaultSettingsForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <explanation>
+    <key>ru</key>
+    <value>Движения и остатки по складу в разрезе контрагентов
+</value>
+  </explanation>
+  <attributes uuid="d990e85b-39fe-4e72-850c-f9fd5c0b18e9">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="448c60f3-7f65-41e7-8158-5c4fa36ad70b">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <types>CatalogRef.Должности</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="89522f14-68df-4e42-8dfe-164e8b787e1c">
+    <name>ФИОДиректор</name>
+    <synonym>
+      <key>ru</key>
+      <value>ФИОДиректор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="ae62f577-6994-4d09-b6dc-9193b493abaf">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="59f8d654-47d2-410d-8143-7ac8e159fc7b">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="e58394b1-b7ba-412b-a1ce-133bc119e9d4">
+    <name>НеИспользуетсяОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не используется основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="28537895-e659-49be-b5b5-0af3a7570a9f">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="8867427f-d980-4e54-9ed0-35ff803331e3">
+    <name>ОсновнаяСхемаКомпоновкиДанных1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных1</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

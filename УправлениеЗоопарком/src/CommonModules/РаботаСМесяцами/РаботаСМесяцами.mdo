@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cedf1c34-e129-44bc-8bb6-2f7b031daa62">
+  <name>РаботаСМесяцами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с месяцами</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2eb97104-3974-4ace-b919-c05852763ba8">
+  <producedTypes>
+    <refType typeId="af41c492-4dc1-4906-bb4c-44a7fe445733" valueTypeId="71af67fe-4aae-4aa6-b1f7-4988d912b0ff"/>
+    <listType typeId="1ba9cf9d-8745-4bda-a71b-641819f79e5b" valueTypeId="fa479101-b44b-4345-8b5c-385d335f7862"/>
+    <managerType typeId="a147e085-37dd-4674-ae39-feea1089c8ae" valueTypeId="4ff89aa2-a143-4a5a-9488-e5ff2a9de49f"/>
+  </producedTypes>
+  <name>СтатусДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус документа</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="94cc310a-9031-434c-8f5b-5181a4fed8d0">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В работе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9e4dfede-2a18-4ab9-ad42-c9e8b13b68db">
+    <name>Утвержден</name>
+    <synonym>
+      <key>ru</key>
+      <value>Утвержден</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

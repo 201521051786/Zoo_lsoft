@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="937dc16b-faa8-4c96-a013-9bd331614195">
+  <name>УчетКормов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет кормов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.УчетК</picture>
+  </picture>
+  <content>CommonPicture.ОбщаяКартинка1</content>
+  <content>Report.НаличиеКормовНаСкладе</content>
+  <content>Report.ИспользованиеКормовПоСекциям</content>
+  <content>AccumulationRegister.УчетКормовНаСкладе</content>
+  <content>AccumulationRegister.КормоваяКартаРегДляОтчета</content>
+  <content>Report.ВедомостьНаВыдачуФуража</content>
+  <content>Report.ТребованиеНакладная</content>
+  <content>Report.НеИспользуетсяОтчетПоСкладу</content>
+  <content>Report.АктНаВыбытие</content>
+  <content>Report.ОтчетПоСкладу1</content>
+  <content>Catalog.НоменклатураПрисоединенныеФайлы</content>
+  <content>Document.СписаниеПродуктов</content>
+  <subsystems>Документы</subsystems>
+  <subsystems>Справочники</subsystems>
+</mdclass:Subsystem>

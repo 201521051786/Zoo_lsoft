@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b546fe6a-78ff-4208-9afe-ccdbdcb6db8a">
+  <producedTypes>
+    <selectionType typeId="b5a22c6d-3441-47dc-a8fe-d3fc762f0b20" valueTypeId="67061651-e3fa-4cd6-9d54-c710b3332f61"/>
+    <listType typeId="04748b0c-dfd2-4c51-b982-37cafb68647f" valueTypeId="879b4da8-890d-4b9a-9d12-42e245f322c2"/>
+    <managerType typeId="b0e09b1b-6d59-41f4-a7ff-944b3f50460b" valueTypeId="8be49eb1-8a2b-4aae-ae64-adbbd362b2df"/>
+    <recordSetType typeId="278995b0-fc9a-4397-a7dd-47af6d286ae7" valueTypeId="cb3c720a-2696-4b07-87ba-4379f70e3641"/>
+    <recordKeyType typeId="d637e409-3b96-4557-abbf-e5c7b66f3e72" valueTypeId="a0cf7fe7-f8c0-46ca-b74b-98bda652a6e0"/>
+    <recordType typeId="ebc088f4-6282-47b3-8ce0-d99181cac050" valueTypeId="31f2fddd-06cb-4e02-9e77-48d7daf97950"/>
+  </producedTypes>
+  <name>УчетКормовНаСкладе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет кормов на складе</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="169b079f-541b-43c5-b74f-adb423bf927f">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="65670af3-80fb-4754-807a-2c555f6e50c7">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="617909ad-6ecd-4822-84e0-5fb5b358f038">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="f37d0579-89d0-439c-8225-153a79137625">
+    <name>ЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Единица измерения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЕдиницыИзмерения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="6960feec-59cb-4c4b-a05a-be5676f5fd30">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="9bd54e0d-77f0-4701-8d3d-3368f1c4dbfa">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

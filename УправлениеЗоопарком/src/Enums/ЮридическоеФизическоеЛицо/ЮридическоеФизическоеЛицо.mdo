@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58617856-a9e4-4687-9b9b-6d264350b9bb">
+  <producedTypes>
+    <refType typeId="1a775b4f-7ea9-473d-ba6a-3e20e69fe7ce" valueTypeId="40b9e4ab-61cf-4a92-9cb3-d2bd33a0f5a4"/>
+    <listType typeId="bb6dc824-927f-4127-aae9-a2473343563d" valueTypeId="9c05479b-518e-43bf-8d82-efed60f59e8b"/>
+    <managerType typeId="4e86fce8-8b4a-4825-a042-929b5568bd45" valueTypeId="e63a86a9-a958-4390-a787-624f97c8534b"/>
+  </producedTypes>
+  <name>ЮридическоеФизическоеЛицо</name>
+  <synonym>
+    <key>ru</key>
+    <value>Юридическое физическое лицо</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bc8b7208-54f7-4fd1-8893-2f7385258a39">
+    <name>ЮридическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юридическое лицо</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4efed300-404b-486f-a675-2772577965f7">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

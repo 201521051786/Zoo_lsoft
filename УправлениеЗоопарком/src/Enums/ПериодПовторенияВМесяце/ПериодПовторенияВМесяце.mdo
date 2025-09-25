@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a46225de-cffc-44c7-b9ec-32fab5e01c7f">
+  <producedTypes>
+    <refType typeId="7405cbed-5165-4112-9bd0-cb94f8a1e3be" valueTypeId="be03223d-ec20-4668-b78d-d13c6d0628aa"/>
+    <listType typeId="b5e4d462-280b-41c1-b11e-31ed2042ceda" valueTypeId="c58b3a00-0bc3-4f4b-bfeb-d8c1a468938f"/>
+    <managerType typeId="eff1f643-4fc6-4633-b5af-d27c7f0722b8" valueTypeId="df8e3fbc-a5c2-47b1-b3d2-14da9b3c8ce8"/>
+  </producedTypes>
+  <name>ПериодПовторенияВМесяце</name>
+  <synonym>
+    <key>ru</key>
+    <value>Период повторения в месяце</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="813b2322-da0f-43ed-9863-dee4086ecc6d">
+    <name>ВДеньМесяца</name>
+    <synonym>
+      <key>ru</key>
+      <value>в день месяца</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a9ba50ac-c223-4c07-815f-ff1665ebc095">
+    <name>ВНеделюМесяца</name>
+    <synonym>
+      <key>ru</key>
+      <value>в неделю месяца</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

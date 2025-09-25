@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="658f5b4a-603e-46f9-aa6e-b6155f424c2d">
+  <producedTypes>
+    <refType typeId="de2f7b57-7e10-4685-a10b-15b4a17544fc" valueTypeId="51815a61-eb50-446e-a4cb-c1464fcc69e8"/>
+    <listType typeId="1f614837-f69c-415c-9104-919e82626723" valueTypeId="34b2a0de-47eb-43e9-b07b-d405fef0a257"/>
+    <managerType typeId="ccb862fb-84df-4449-b878-2cf3708c301b" valueTypeId="57adad20-3001-4c38-82d1-4d23807874a4"/>
+  </producedTypes>
+  <name>Возраст</name>
+  <synonym>
+    <key>ru</key>
+    <value>Возраст</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d22fed64-968e-49b2-8521-56fd47de6b0a">
+    <name>ВзрослоеЖивотное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Взрослое животное</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d84aaa4d-1adf-4694-85b4-65ceb528d189">
+    <name>Молодняк</name>
+    <synonym>
+      <key>ru</key>
+      <value>Молодняк</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

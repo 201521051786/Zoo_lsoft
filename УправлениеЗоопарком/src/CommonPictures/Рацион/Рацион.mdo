@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b4409907-14b9-4b76-8f63-86032b5d54ac">
+  <name>Рацион</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рацион</value>
+  </synonym>
+</mdclass:CommonPicture>

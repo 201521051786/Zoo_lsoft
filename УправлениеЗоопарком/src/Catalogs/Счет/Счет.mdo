@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9c3936c7-922d-467a-8f2e-d07e5815f3ab">
+  <producedTypes>
+    <objectType typeId="f9b6d15c-b409-441b-bffd-dfbbffc43833" valueTypeId="31cbfec7-93b2-4cb4-8233-1c608e185bb2"/>
+    <refType typeId="6e54a6ad-a43f-4163-85d5-79afce1456d2" valueTypeId="6bb65395-9a27-43b2-be09-f10ad9a09f8e"/>
+    <selectionType typeId="36cf6ec9-7e28-41c3-ab9d-e4a3ed8361f1" valueTypeId="fb4dafa3-d86b-4eb1-9936-fe77058dc887"/>
+    <listType typeId="a1a28d69-eb16-404e-8d4a-525e0a7d7d18" valueTypeId="0d745284-bebd-4303-b238-cf841bba7862"/>
+    <managerType typeId="11b19853-4b21-4935-8b2a-bd33dd472eb3" valueTypeId="a64ab8d8-3755-4527-83cf-fb3aa2e5d3f9"/>
+  </producedTypes>
+  <name>Счет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Счета учета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Счет.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Счет.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="38fe7aab-e4bc-4e08-935f-6c4b7758af54">
+      <name>ВзрослоеПогловьеМолодняк</name>
+      <description>Взрослое погловье/Молодняк</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+      <isFolder>true</isFolder>
+    </items>
+    <items id="fec13a97-0314-4950-913b-0c32e5810792">
+      <name>ВнеУчета</name>
+      <description>Вне учета</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+      <isFolder>true</isFolder>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Счет.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Счет.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="6d12395e-d7db-4f32-85af-d52efeac6a81">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="32a57ae4-cc1d-4b74-8251-c894387872d4">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fa8857ab-3f31-485c-8da5-bc0b4bb0858b">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

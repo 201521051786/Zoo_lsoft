@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b352e2e-40e1-4237-8021-2579064d9e9a">
+  <producedTypes>
+    <selectionType typeId="09f0c272-7506-4e5a-97ca-f9ce96250929" valueTypeId="cc7d4b02-e013-42a0-8a21-1f1eefd27675"/>
+    <listType typeId="c3f41b8b-3183-4fac-bfd7-b64db39f7e72" valueTypeId="d1f33c92-33ce-4d50-b415-9a6c194e44e8"/>
+    <managerType typeId="b46c0632-91d5-412f-88d9-2d0dd64a2842" valueTypeId="0f5ab37a-5be5-4041-ac35-b565b6046282"/>
+    <recordSetType typeId="64dbd978-5b6c-4eb5-a6e2-b0489929c261" valueTypeId="7ee48b4c-de3f-481a-ad8b-1e0fd013b444"/>
+    <recordKeyType typeId="0ac12596-bd0c-4363-9d9a-9f8e70bf1a92" valueTypeId="e75618e1-7aa9-4739-92fa-6ff460c07caa"/>
+    <recordType typeId="694de040-fb2f-4356-bae0-a7b6f0b4d9e9" valueTypeId="994b7e7f-dfc8-48e9-868c-fcfa3f2720de"/>
+  </producedTypes>
+  <name>УчетЖивотных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет животных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="230bfd81-a9cb-4fce-b7bb-646ed64ae67d">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="c6982e6e-78b1-45e1-ac9f-53e36e3af07d">
+    <name>Животное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Животное</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Животные</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="fa9bfa78-f208-4d52-b090-881561c18e92">
+    <name>ВидДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид действия</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыВыбытия</types>
+      <types>EnumRef.ВидыПоступления</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="c3cba27b-5c6c-42dd-9259-90e022079fed">
+    <name>Секция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Секция</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="5a93d9b8-21ab-4da8-9fda-78798bfa4793">
+    <name>Молодняк</name>
+    <synonym>
+      <key>ru</key>
+      <value>Молодняк</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="5f917ebd-ef1b-454e-a94a-597fc5521a5e">
+    <name>Состояние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="17e355a2-6501-4b10-aeb6-630eb075af9c">
+    <name>Счет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Счет</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="5c2d262b-e13c-468a-9351-9a65c3a0da73">
+    <name>КФО</name>
+    <synonym>
+      <key>ru</key>
+      <value>КФО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КФО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
